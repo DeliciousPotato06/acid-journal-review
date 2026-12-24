@@ -909,6 +909,7 @@ text-indent: -1em;
 }
 .reveal .slide:not(.center) {
 height: 100%;
+overflow-y: auto;
 }
 .reveal .slide.scrollable {
 overflow-y: auto;
@@ -981,54 +982,21 @@ margin-left: auto;
 margin-right: 0; }
 </style>
   <style>
-:root {--ink:#122d45; --sea:#00786d; --rust:#ae4629; --muted:#466177; --rule:#cbd9df; --r-link-color:var(--sea); --r-background-color:#fcfdfc}
-.reveal, .reveal h2, .reveal button {font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Arial,sans-serif}
-.reveal .slides section.slide {box-sizing:border-box; height:720px; padding:76px 44px 0; text-align:left; font-size:31px; color:var(--ink); line-height:1.48; word-break:keep-all; letter-spacing:-.025em; font-variant-numeric:tabular-nums}
-.reveal .slides section.slide h2 {font-size:49px; font-weight:750; line-height:1.28; margin:0 0 32px; letter-spacing:-.04em; color:var(--ink)}
-.reveal .slides .topic,.reveal .slides .source {position:absolute; left:44px; right:44px; display:flex; justify-content:space-between; align-items:center; line-height:1.4}
-.reveal .slides .topic {top:16px; font-size:21px; font-weight:bold; color:var(--sea); letter-spacing:.025em; border-bottom:2px solid var(--rule); padding-bottom:10px}
-.reveal .topic span:last-child {color:var(--muted); font-size:19px; letter-spacing:.065em}
-.reveal .slides .source {bottom:14px; font-size:19px; color:var(--muted); border-top:1px solid var(--rule); padding-top:12px; letter-spacing:0}
-.reveal .source a {color:#315d78; text-decoration:underline; text-underline-offset:4px}
-.reveal .slides section.slide p {margin:0 0 19px}
-.reveal .slides section.slide .source p {margin:0}
-.reveal strong,.reveal .green {color:var(--sea); font-weight:bold}
-.reveal .rust {color:var(--rust); font-weight:bold}
-.reveal .slides section.slide table {border-collapse:collapse; font-size:30px; width:100%; margin:19px 0 21px; line-height:1.36}
-.reveal .slides section.slide table :is(th,td) {text-align:left; padding:13px 18px; border:0; border-bottom:1.5px solid var(--rule); vertical-align:middle}
-.reveal .slides section.slide th {background:#e9eff2; font-size:25px; color:#304b63}
-.reveal .slides section.slide td:first-child {font-weight:650}
-.reveal .slides section.slide .tight table :is(th,td){padding:11px 16px}
-.reveal .slides section.slide .tight table {font-size:28px}
-.reveal .slides .key {border-left:6px solid var(--sea); background:#e5f3ef; padding:14px 20px; margin:20px 0 0; font-size:29px}
-.reveal .slides section.slide :is(.key,.pair,.formula,.small,.token) p:last-child {margin-bottom:0}
-.reveal .slides .small {color:var(--muted); font-size:25px; margin:16px 0}
-.reveal .slides .pair {display:grid; grid-template-columns:1fr 1fr; gap:52px; margin:32px 0}
-.reveal .pair>div {border-top:4px solid var(--sea); padding:20px 0 0}
-.reveal .pair>div+div {border-color:#456587}
-.reveal .pair b {font-size:58px; letter-spacing:-.04em; line-height:1.35; display:block}
-.reveal .pair em {display:block; font-size:26px; color:var(--muted); font-style:normal; margin-top:8px}
-.reveal .formula {text-align:center; font-weight:600; padding:15px 12px; font-size:39px; line-height:1.45; background:#edf3f7; margin:14px 0; letter-spacing:0}
-.reveal .formula sub,.reveal .formula sup {font-size:65%}
-.reveal .formula sub {vertical-align:sub}
-.reveal .formula sup {vertical-align:super}
-.reveal .slides .token {font-size:24px; color:var(--rust); font-weight:650; margin:0 0 13px}
-.reveal .slides svg {display:block; width:100%; font-family:inherit; margin:8px auto; letter-spacing:0}
-.reveal .slides .cover h2 {font-size:63px!important; margin-top:53px!important; max-width:1100px; line-height:1.32!important}
-.reveal .cover .question {font-size:38px; margin:48px 0 64px; font-weight:650; color:var(--sea)}
-.reveal .cover .by {font-size:24px; letter-spacing:.035em; color:var(--muted)}
-.reveal .slides .extra .topic {color:var(--rust)}
-.reveal .slides .choice {display:flex; gap:14px; align-items:center; font-size:26px}
-.reveal .choice button {font-size:26px; padding:5px 22px; border:2px solid #41837e; background:transparent; color:var(--sea); cursor:pointer; border-radius:6px}
-.reveal .choice button[aria-pressed=true] {background:var(--sea); color:white}
-.reveal .choice span {margin-left:auto; color:var(--rust); font-size:23px}
-.reveal .slides :is(#lecture-4,#lecture-8,#appendix-6) table {margin-top:12px!important; margin-bottom:14px!important}
-.reveal .slides #lecture-4 table :is(th,td) {padding-block:10px}
-.reveal .slides #appendix-6 .formula {margin:6px 0; padding:9px}
-.reveal .slides #appendix-6 .tight table :is(th,td) {padding-block:8px}
-.reveal .slides #appendix-6 .small {margin:9px 0}
-.reveal .slides #lecture-8 .pair {margin:13px 0!important}
-.reveal .progress {color:var(--sea)}
+.reveal .slides section {word-break: keep-all;}
+.reveal .slides #lecture-1 {text-align: center;}
+.reveal .slides #lecture-1 h2 {font-size: 2em; letter-spacing: -0.03em; text-wrap: balance;}
+.reveal .slides #lecture-1 .paper {font-size: .625em;}
+.reveal .slides section table {margin: .8em auto;}
+.reveal .slides .source {font-size: .66em; color: #555; margin-top: 1.8em;}
+.reveal .slides .source a {color: inherit; text-decoration: underline;}
+.reveal .slides .formula {font-size: 1.18em; text-align: center; margin: 1.2em 0;}
+.reveal .slides .formula sub {vertical-align: sub; font-size: .7em;}
+.reveal .slides svg {display: block; width: 100%; margin: .7em auto;}
+#appendix-7 .formula {margin: .7em auto;}
+#ow-choice button {font: inherit; cursor: pointer; background: white; color: darkblue; padding: .12em .55em; border: 1px solid #999;}
+#ow-choice button[aria-pressed=true] {background: darkblue; color: white;}
+#ow-out {margin: 1em auto; line-height: 1.8;}
+#ow-out b {margin-left: 1em;}
 </style>
 </head>
 <body class="quarto-light">
@@ -1036,44 +1004,60 @@ margin-right: 0; }
     <div class="slides">
 
 
-<section id="lecture-1" class="slide level2 cover">
+<section id="lecture-1" class="slide level2 center">
 <h2>임신 중 위산분비억제제 처방과<br>자녀의 신경정신질환</h2>
-<div class="topic"><span>01　연구 질문과 핵심 결과</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="question">
 <p>비교 대상을 바꾸면, 처방과 진단의 연관성도 달라질까?</p>
+<p>BURIM KIM</p>
+<div class="paper">
+<p>저널 리뷰 · 임상연구 통계 강의</p>
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong S, Lee S, Kim H, et al. <em>JAMA</em>. 2026;335(7):609–618.</a></p>
 </div>
-<div class="by">
-<p>BURIM KIM　 /　 저널 리뷰 · 임상연구 통계 강의</p>
-</div>
-<div class="small">
-<p>Hong S, Lee S, Kim H, et al.　JAMA. 2026;335(7):609–618.</p>
-</div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E1–2 · 연구 질문, Key Points　 /　 doi:10.1001/jama.2025.23956</span><span></span></div>
 
 </section>
-<section id="lecture-2" class="slide level2">
-<h2>비교 대상을 바꾸자 위험비가 달라졌다</h2>
-<div class="topic"><span>02　연구 질문과 핵심 결과</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>전체 신경정신질환 첫 진단</strong>　·　노출군 대 비노출군의 보정 위험비(hazard ratio, HR)</p>
-<div class="pair">
-<div>중첩가중 코호트<b>1.13</b><em>95% 신뢰구간　1.11–1.15</em></div>
-<div>같은 어머니의 자녀 비교<b>1.00</b><em>95% 신뢰구간　0.97–1.03</em></div>
-</div>
-<div class="key">
-<p>중첩가중 후에는 연관성이 보였고, 형제 비교에서는 뚜렷한 차이가 없었다.</p>
-</div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5–8 · Figure 2, Figure 4 · eTable 5, 14</span><span><a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html" target="_blank" rel="noopener">UCLA · 생존분석</a></span></div>
-
-</section>
-<section id="lecture-3" class="slide level2">
-<h2>건강보험 기록으로 모자 약 277만 쌍을 추적했다</h2>
-<div class="topic"><span>03　연구 설계와 대상자</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p>국민건강보험공단(NHIS) 자료로 구성한 <strong>후향적 출생 코호트</strong></p>
+<section id="lecture-2" class="slide level2 smaller">
+<h2>Key findings</h2>
+<p><strong>전체 신경정신질환 첫 진단</strong>　·　위험비(hazard ratio, HR)</p>
 <table class="caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
+<thead>
+<tr class="header">
+<th>노출군 대 비노출군</th>
+<th>중첩가중 코호트</th>
+<th>형제 비교 코호트</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>보정 위험비(HR)</td>
+<td><strong>1.13</strong></td>
+<td><strong>1.00</strong></td>
+</tr>
+<tr class="even">
+<td>95% 신뢰구간</td>
+<td>1.11–1.15</td>
+<td>0.97–1.03</td>
+</tr>
+</tbody>
+</table>
+<p>중첩가중 후에는 연관성이 보였고, <strong>형제 비교에서는 뚜렷한 차이가 없었다.</strong></p>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5–8 · Figure 2, Figure 4 · eTable 5, 14</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html">UCLA · 생존분석</a></p>
+</div>
+
+</section>
+<section id="lecture-3" class="slide level2 smaller">
+<h2>Study design</h2>
+<div class="panel-tabset">
+<ul id="tabset-1" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-1-1">Cohort</a></li><li><a href="#tabset-1-2">Participants</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1">
+<ul>
+<li><strong>후향적 출생 코호트</strong>　국민건강보험공단(NHIS) 자료 <br><br></li>
+<li>2010–2017년 출생아와 어머니 <strong>2,777,119쌍</strong> <br><br></li>
+<li>2023년 말까지 평균 <strong>10.3년</strong> 추적</li>
+</ul>
+</div>
+<div id="tabset-1-2">
+<table class="caption-top">
 <thead>
 <tr class="header">
 <th>대상자 선정</th>
@@ -1090,63 +1074,52 @@ margin-right: 0; }
 <td><strong>2,777,119쌍</strong></td>
 </tr>
 <tr class="odd">
-<td>임신 중 처방 여부에 따라 구분</td>
-<td>노출 507,845쌍　·　비노출 2,269,274쌍</td>
+<td>임신 중 처방 있음</td>
+<td>507,845쌍</td>
+</tr>
+<tr class="even">
+<td>임신 중 처방 없음</td>
+<td>2,269,274쌍</td>
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>2010–2017년 출생아를 2023년 말까지 평균 <strong>10.3년</strong> 추적했다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E2 · Study Population　 /　 E4 · Figure 1　 /　 E5 · Study Cohort</span><span></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E2 · Study Population · E4 · Figure 1 · E5 · Study Cohort</a></p>
+</div>
 
 </section>
-<section id="lecture-4" class="slide level2">
-<h2>임신 중 처방과 출생 후 첫 진단을 연결한다</h2>
-<div class="topic"><span>04　연구 설계와 대상자</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<table class="caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>관찰 구간</th>
-<th>기록에서 읽는 정보</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>임신 전 12개월</td>
-<td>산모의 질환과 입원·외래 이용 이력</td>
-</tr>
-<tr class="even">
-<td>임신 중</td>
-<td><strong>노출군</strong>　PPI 또는 H2RA를 한 번 이상 처방</td>
-</tr>
-<tr class="odd">
-<td>임신 시작 30일 전부터 출산까지</td>
-<td><strong>비노출군</strong>　두 약제 모두 처방 없음</td>
-</tr>
-<tr class="even">
-<td>출생 이후</td>
-<td>대상 질환 중 처음 기록된 ICD-10 진단</td>
-</tr>
-</tbody>
-</table>
-<div class="small">
-<p>대상 질환　 ADHD, 자폐스펙트럼장애, 지적장애, 중증 신경정신질환, 강박장애</p>
+<section id="lecture-4" class="slide level2 smaller">
+<h2>Exposure and outcome</h2>
+<div class="panel-tabset">
+<ul id="tabset-2" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-2-1">Exposure</a></li><li><a href="#tabset-2-2">Outcome</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1">
+<ul>
+<li><strong>임신 전 12개월</strong>　산모의 질환과 입원·외래 이용 이력 확인 <br><br></li>
+<li><strong>노출군</strong>　임신 중 PPI 또는 H2RA를 한 번 이상 처방 <br><br></li>
+<li><strong>비노출군</strong>　임신 시작 30일 전부터 출산까지 두 약제 모두 처방 없음 <br><br></li>
+<li>처방 기록으로 실제 복용 여부까지 알 수는 없다.</li>
+</ul>
 </div>
-<div class="key">
-<p>처방 기록으로 실제 복용 여부까지 알 수는 없다.</p>
+<div id="tabset-2-2">
+<ul>
+<li><strong>사건</strong>　출생 후 대상 질환 중 처음 기록된 ICD-10 진단 <br><br></li>
+<li><strong>대상 질환</strong>　ADHD, 자폐스펙트럼장애, 지적장애, 중증 신경정신질환, 강박장애</li>
+</ul>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E2, E4–5 · Figure 1, Exposure, Outcome　 /　 eTable 2, 4</span><span></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E2, E4–5 · Figure 1, Exposure, Outcome · eTable 2, 4</a></p>
+</div>
 
 </section>
-<section id="lecture-5" class="slide level2">
-<h2>약을 처방받기 전부터 두 군은 달랐다</h2>
-<div class="topic"><span>05　교란과 DAG</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>Table 1</strong>　임신 전 산모 특성 두 가지</p>
+<section id="lecture-5" class="slide level2 smaller">
+<h2>Confounding</h2>
+<p><strong>Table 1</strong>　약을 처방받기 전부터 두 군은 달랐다.</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1168,16 +1141,15 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
 <p>처방과 자녀의 진단에 모두 영향을 주는 요인이 있다면 두 군의 단순 비교에 <strong>교란(confounding)</strong>이 생길 수 있다.</p>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E3 · Table 1, 보충자료 1 · eFigure 1</a>　·　<a href="https://doi.org/10.1002/psp4.12894">Rogers 등 · DAG</a></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E3 · Table 1 발췌, 가중 전　 /　 보충자료 1 · eFigure 1</span><span><a href="https://doi.org/10.1002/psp4.12894" target="_blank" rel="noopener">Rogers 등 · DAG</a></span></div>
 
 </section>
-<section id="lecture-6" class="slide level2">
-<h2>DAG로 처방과 진단의 공통 원인을 찾는다</h2>
-<div class="topic"><span>06　교란과 DAG</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p>방향성 비순환 그래프(DAG)에서 화살표는 연구자가 가정한 영향의 방향이다.</p>
+<section id="lecture-6" class="slide level2 smaller">
+<h2>Reading a DAG</h2>
+<p>방향성 비순환 그래프(DAG)의 화살표는 <strong>가정한 영향의 방향</strong>이다.</p>
 <svg viewbox="0 0 1180 275" role="img" aria-label="산모의 정신질환 이력이 처방과 자녀 진단 모두에 영향을 준다고 가정한 예시">
 <defs><marker id="arr" markerwidth="9" markerheight="9" refx="8" refy="4.5" orient="auto"><path d="M0 0L9 4.5 0 9Z" fill="#48647a" /></marker></defs>
 <g fill="#e8f3ef" stroke="#00786d" stroke-width="2"><rect x="378" y="10" width="424" height="74" rx="8" /><rect x="25" y="183" width="376" height="74" rx="8" fill="#edf3f7" stroke="#48647a" /><rect x="779" y="183" width="376" height="74" rx="8" fill="#edf3f7" stroke="#48647a" /></g>
@@ -1185,34 +1157,46 @@ margin-right: 0; }
 <g stroke="#48647a" stroke-width="4" marker-end="url(#arr)"><path d="M454 85L237 175" /><path d="M726 85L943 175" /><path d="M414 222H765" stroke-dasharray="11 8" /></g>
 <text x="590" y="201" text-anchor="middle" font-size="26" fill="#ae4629">연구 질문</text>
 </svg>
-<div class="key">
 <p>공통 원인의 분포를 맞추면 그 경로를 통해 생기는 교란을 줄일 수 있다.</p>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Statistical Analysis · 보충자료 1 p.2 · eFigure 1에서 단순화</a>　·　<a href="https://doi.org/10.1002/psp4.12894">Rogers 등 · DAG</a></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Statistical Analysis　 /　 보충자료 1 p.2 · eFigure 1에서 단순화</span><span><a href="https://doi.org/10.1002/psp4.12894" target="_blank" rel="noopener">Rogers 등 · DAG</a></span></div>
 
 </section>
-<section id="lecture-7" class="slide level2">
-<h2>성향점수는 산모가 처방받을 확률이다</h2>
-<div class="topic"><span>07　성향점수와 중첩가중</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>성향점수(propensity score)</strong>는 나이, 질환 이력, 의료 이용 등 산모 특성을 요약한다.</p>
+<section id="lecture-7" class="slide level2 smaller">
+<h2>Propensity score</h2>
+<div class="panel-tabset">
+<ul id="tabset-3" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-3-1">Concept</a></li><li><a href="#tabset-3-2">Formula</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1">
+<ul>
+<li><strong>성향점수(propensity score, PS)</strong>　산모의 나이, 질환 이력, 의료 이용 등으로 추정한 처방 확률 <br><br></li>
+<li>예측하는 대상은 <strong>산모의 처방 여부</strong>다. 자녀의 진단은 이후에 비교한다. <br><br></li>
+<li><strong>가상의 예시</strong>　성향점수가 0.9인 산모도 실제로는 처방받을 수도, 받지 않을 수도 있다.</li>
+</ul>
+</div>
+<div id="tabset-3-2">
 <div class="formula">e(X) = P(A = 1 | X)</div>
-<div class="small">
-<p>X　산모의 특성　　 A　처방 여부(1은 처방, 0은 미처방)　　 e(X)　성향점수</p>
+<ul>
+<li><strong>X</strong>　산모의 특성 <br><br></li>
+<li><strong>A</strong>　처방 여부 (1은 처방, 0은 미처방) <br><br></li>
+<li><strong>e(X)</strong>　성향점수</li>
+</ul>
 </div>
-<div class="token">
-<p>가상의 예시</p>
 </div>
-<p>성향점수 <strong>0.9</strong>인 산모도 실제로는 처방받을 수도, 받지 않을 수도 있다.</p>
-<div class="key">
-<p>예측하는 대상은 산모의 처방 여부다. 자녀의 진단은 이후에 비교한다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E3 · Table 1　 /　 E5 · Statistical Analysis</span><span><a href="https://doi.org/10.1001/jama.2020.7819" target="_blank" rel="noopener">Thomas 등 · JAMA 2020</a>　·　<a href="https://doi.org/10.1002/sim.6607" target="_blank" rel="noopener">Austin &amp; Stuart · 균형 진단</a></span></div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E3 · Table 1 · E5 · Statistical Analysis</a>　·　<a href="https://doi.org/10.1001/jama.2020.7819">Thomas 등 · JAMA 2020</a>　·　<a href="https://doi.org/10.1002/sim.6607">Austin &amp; Stuart · 균형 진단</a></p>
+</div>
 
 </section>
-<section id="lecture-8" class="slide level2">
-<h2>가중법에 따라 대표하는 집단이 달라진다</h2>
-<div class="topic"><span>08　성향점수와 중첩가중(Overlap weighting)</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="tight">
+<section id="lecture-8" class="slide level2 smaller">
+<h2>Overlap weighting</h2>
+<div class="panel-tabset">
+<ul id="tabset-4" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-4-1">IPTW vs OW</a></li><li><a href="#tabset-4-2">Example</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1">
+<p><strong>가중법에 따라 대표하는 집단이 달라진다.</strong></p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1237,15 +1221,18 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
+<p>e는 성향점수다. 이 연구에는 <strong>중첩가중법(OW)</strong>을 적용했다.</p>
 </div>
+<div id="tabset-4-2">
+<p><strong>가상의 예시</strong>　성향점수가 같은 산모 100명</p>
 <div class="choice" id="ow-choice">성향점수 <i>e</i>
 <button type="button" data-n="10" aria-pressed="false">0.1</button>
 <button type="button" data-n="50" aria-pressed="false">0.5</button>
 <button type="button" data-n="90" aria-pressed="true">0.9</button>
-<span>가상의 예시 · 같은 점수의 산모 100명</span></div>
-<div id="ow-out" class="pair" aria-live="polite" style="margin:19px 0">
-<div>노출군의 OW 가중치 합<b style="font-size:40px">90명 × 0.1 = 9</b></div>
-<div>비노출군의 OW 가중치 합<b style="font-size:40px">10명 × 0.9 = 9</b></div></div>
+</div>
+<div id="ow-out" aria-live="polite" style="margin:19px 0">
+<div>노출군의 OW 가중치 합<b>90명 × 0.1 = 9</b></div>
+<div>비노출군의 OW 가중치 합<b>10명 × 0.9 = 9</b></div></div>
 <script>
 (() => {
   const buttons = document.querySelectorAll('#ow-choice button');
@@ -1259,58 +1246,71 @@ margin-right: 0; }
   }));
 })();
 </script>
-<div class="key">
 <p><strong>0.5</strong>일 때는 각 군의 합이 25다. 같은 100명이라도 0.9일 때보다 비중이 크다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E2, E5 · 중첩가중 적용　 /　 IPTW는 방법 설명용</span><span><a href="https://doi.org/10.1001/jama.2020.7819" target="_blank" rel="noopener">Thomas 등 · JAMA 2020</a>　·　<a href="https://www2.stat.duke.edu/~fl35/OW/ICHPS2023.pdf#page=10" target="_blank" rel="noopener">Duke · 가중치와 대상 집단</a></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E2, E5 · 중첩가중 적용</a>　·　<a href="https://doi.org/10.1001/jama.2020.7819">Thomas 등 · JAMA 2020</a>　·　<a href="https://www2.stat.duke.edu/~fl35/OW/ICHPS2023.pdf#page=10">Duke · 가중치와 대상 집단</a></p>
+</div>
 
 </section>
-<section id="lecture-9" class="slide level2">
-<h2>가중치가 잘 작동했는지 SMD로 확인한다</h2>
-<div class="topic"><span>09　성향점수와 중첩가중</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>표준화 평균차(SMD)</strong>는 두 군의 평균이나 비율 차이를 표준편차 단위로 나타낸다.</p>
-<div class="small">
+<section id="lecture-9" class="slide level2 smaller">
+<h2>Covariate balance</h2>
+<div class="panel-tabset">
+<ul id="tabset-5" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-5-1">Table 1</a></li><li><a href="#tabset-5-2">SMD</a></li></ul>
+<div class="tab-content">
+<div id="tabset-5-1">
 <p>임신 전 산모 특성　·　각 칸의 비율은 노출군 / 비노출군 순서</p>
-</div>
 <table class="caption-top">
 <thead>
 <tr class="header">
 <th>Table 1</th>
-<th>가중 전</th>
-<th>가중 전 SMD</th>
-<th>가중 후</th>
-<th>가중 후 SMD</th>
+<th>위장질환</th>
+<th>경증 정신질환</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>위장질환</td>
+<td>가중 전 비율</td>
 <td>34.3% / 20.3%</td>
-<td>0.317</td>
-<td>30.9% / 30.9%</td>
-<td><strong>&lt;0.001</strong></td>
+<td>16.3% / 10.5%</td>
 </tr>
 <tr class="even">
-<td>경증 정신질환</td>
-<td>16.3% / 10.5%</td>
-<td>0.170</td>
+<td>가중 후 비율</td>
+<td>30.9% / 30.9%</td>
 <td>14.8% / 14.8%</td>
+</tr>
+<tr class="odd">
+<td>가중 전 SMD</td>
+<td>0.317</td>
+<td>0.170</td>
+</tr>
+<tr class="even">
+<td>가중 후 SMD</td>
+<td><strong>&lt;0.001</strong></td>
 <td><strong>&lt;0.001</strong></td>
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>두 행 모두 <strong>절댓값 0.1 미만</strong>이다. 측정하지 않은 요인의 균형은 알 수 없다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E3 · Table 1 발췌　 /　 E5 · Statistical Analysis</span><span><a href="https://doi.org/10.1002/sim.6607" target="_blank" rel="noopener">Austin &amp; Stuart · 균형 진단</a>　·　<a href="https://doi.org/10.1001/jama.2020.7819" target="_blank" rel="noopener">Thomas 등 · JAMA 2020</a></span></div>
+<div id="tabset-5-2">
+<ul>
+<li><strong>표준화 평균차(SMD)</strong>　두 군의 평균이나 비율 차이를 표준편차 단위로 나타낸다. <br><br></li>
+<li>이 연구에서는 <strong>절댓값 0.1 미만</strong>을 균형 기준으로 삼았다. <br><br></li>
+<li>측정하지 않은 요인의 균형은 알 수 없다.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E3 · Table 1 발췌 · E5 · Statistical Analysis</a>　·　<a href="https://doi.org/10.1002/sim.6607">Austin &amp; Stuart · 균형 진단</a>　·　<a href="https://doi.org/10.1001/jama.2020.7819">Thomas 등 · JAMA 2020</a></p>
+</div>
 
 </section>
-<section id="lecture-10" class="slide level2">
-<h2>Cox 모형은 진단이 생길 때마다 비교 대상을 갱신한다</h2>
-<div class="topic"><span>10　Cox 모형과 위험비</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="token">
-<p>가상의 예시 · 출생부터 관찰한 아이 네 명　 /　 ● 첫 진단　 │ 진단 없이 관찰 종료</p>
-</div>
+<section id="lecture-10" class="slide level2 smaller">
+<h2>Cox model</h2>
+<p><strong>가상의 예시</strong>　출생부터 관찰한 아이 네 명</p>
 <svg viewbox="0 0 1180 292" role="img" aria-label="네 아이 중 A는 4세, C는 7세에 처음 진단되고 B는 5세, D는 9세에 검열된다.">
 <g fill="#e3f3ed"><rect x="447" y="3" width="46" height="238" /><rect x="717" y="3" width="46" height="238" /></g>
 <g fill="#122d45" font-size="28" font-weight="bold"><text x="30" y="43">A</text><text x="30" y="98">B</text><text x="30" y="153">C</text><text x="30" y="208">D</text></g>
@@ -1319,19 +1319,27 @@ margin-right: 0; }
 <path d="M110 236H1060" stroke="#8a9eaa" stroke-width="2" />
 <g fill="#37526b" font-size="26" text-anchor="middle"><text x="110" y="274">출생</text><text x="470" y="274">4세</text><text x="560" y="274">5세</text><text x="740" y="274">7세</text><text x="920" y="274">9세</text></g>
 <g font-size="25" fill="#456178"><text x="582" y="98">검열</text><text x="943" y="208">검열</text></g></svg>
-<div class="key">
+<p>● 첫 진단　│ 진단 없이 관찰 종료</p>
 <p><strong>위험집합(risk set)</strong>　4세 직전에는 A·B·C·D, 7세 직전에는 C·D가 남는다.</p>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Outcome, Statistical Analysis</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html">UCLA · 생존분석</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12">Duke · 부분우도</a></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Outcome, Statistical Analysis</span><span><a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html" target="_blank" rel="noopener">UCLA · 생존분석</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12" target="_blank" rel="noopener">Duke · 부분우도</a></span></div>
 
 </section>
-<section id="lecture-11" class="slide level2">
-<h2>HR 1.13은 첫 진단의 순간위험을 비교한 값이다</h2>
-<div class="topic"><span>11　Cox 모형과 위험비</span><span>JAMA　/　2026　　 STATISTICS</span></div>
+<section id="lecture-11" class="slide level2 smaller">
+<h2>Hazard ratio</h2>
+<div class="panel-tabset">
+<ul id="tabset-6" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-6-1">Formula</a></li><li><a href="#tabset-6-2">In this paper</a></li></ul>
+<div class="tab-content">
+<div id="tabset-6-1">
 <div class="formula">HR = h₁(t) / h₀(t)</div>
-<div class="small">
-<p>t　추적 시점　　 h₁(t)　노출군의 순간위험　　 h₀(t)　비노출군의 순간위험</p>
+<ul>
+<li><strong>t</strong>　추적 시점 <br><br></li>
+<li><strong>h₁(t)</strong>　노출군의 순간위험 <br><br></li>
+<li><strong>h₀(t)</strong>　비노출군의 순간위험</li>
+</ul>
 </div>
+<div id="tabset-6-2">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1353,18 +1361,23 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>그때까지 진단 없이 관찰 중인 아이들에서, 노출군의 첫 진단 순간위험이 약 <strong>13% 높았다.</strong></p>
+<p>그때까지 진단 없이 관찰 중인 아이들에서 노출군의 첫 진단 순간위험이 약 <strong>13% 높았다.</strong></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5–6 · Figure 2 각주 b　 /　 eTable 5</span><span><a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html" target="_blank" rel="noopener">UCLA · 생존분석</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12" target="_blank" rel="noopener">Duke · 부분우도</a></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5–6 · Figure 2 각주 b · eTable 5</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html">UCLA · 생존분석</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12">Duke · 부분우도</a></p>
+</div>
 
 </section>
-<section id="lecture-12" class="slide level2">
-<h2>비례위험 가정은 HR이 시간에 따라 일정하다는 뜻이다</h2>
-<div class="topic"><span>12　Cox 모형과 위험비</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="token">
-<p>가상의 예시 · 같은 조건에서 추적 시기별 순간위험비 비교</p>
-</div>
+<section id="lecture-12" class="slide level2 smaller">
+<h2>Proportional hazards</h2>
+<div class="panel-tabset">
+<ul id="tabset-7" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-7-1">Assumption</a></li><li><a href="#tabset-7-2">Check</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1">
+<p><strong>비례위험 가정</strong>　시간이 지나도 두 군의 HR이 일정하다.</p>
+<p><strong>가상의 예시</strong>　같은 조건에서 시기별 순간위험비 비교</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1389,19 +1402,27 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<p>점검 방법　 <strong>Schoenfeld 잔차</strong>가 시간에 따라 체계적으로 달라지는지 살펴본다.</p>
-<div class="key">
-<p>본문과 부록에서 비례위험 가정의 점검 결과는 확인되지 않았다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Cox 비례위험 모형 사용</span><span><a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html" target="_blank" rel="noopener">UCLA · 생존분석</a>　·　<a href="https://stat.ethz.ch/R-manual/R-devel/library/survival/html/cox.zph.html" target="_blank" rel="noopener">Schoenfeld 잔차 · survival</a></span></div>
+<div id="tabset-7-2">
+<ul>
+<li><strong>Schoenfeld 잔차</strong>가 시간에 따라 체계적으로 달라지는지 살펴본다. <br><br></li>
+<li>본문과 부록에서 비례위험 가정의 점검 결과는 확인되지 않았다.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Cox 비례위험 모형 사용</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html">UCLA · 생존분석</a>　·　<a href="https://stat.ethz.ch/R-manual/R-devel/library/survival/html/cox.zph.html">Schoenfeld 잔차 · survival</a></p>
+</div>
 
 </section>
-<section id="lecture-13" class="slide level2">
-<h2>같은 가족 안에서 처방이 달랐던 임신을 비교한다</h2>
-<div class="topic"><span>13　형제 비교와 층화 Cox</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="token">
-<p>가상의 예시 · 같은 어머니의 두 자녀</p>
-</div>
+<section id="lecture-13" class="slide level2 smaller">
+<h2>Sibling comparison</h2>
+<div class="panel-tabset">
+<ul id="tabset-8" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-8-1">Example</a></li><li><a href="#tabset-8-2">In this paper</a></li></ul>
+<div class="tab-content">
+<div id="tabset-8-1">
+<p><strong>가상의 예시</strong>　같은 어머니의 두 자녀</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1432,30 +1453,48 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>형제 비교 코호트는 <strong>노출 157,069명, 비노출 164,669명</strong>이다. 자녀가 셋 이상인 가족도 포함될 수 있다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E4–6 · Figure 1, Sibling-Matched Analyses　 /　 eTable 13</span><span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/" target="_blank" rel="noopener">Frisell · 형제 비교</a></span></div>
+<div id="tabset-8-2">
+<ul>
+<li>같은 가족 안에서 <strong>처방 여부가 달랐던 임신</strong>을 비교한다. <br><br></li>
+<li><strong>형제 비교 코호트</strong>　노출 157,069명, 비노출 164,669명 <br><br></li>
+<li>자녀가 셋 이상인 가족도 포함될 수 있다.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E4–6 · Figure 1, Sibling-Matched Analyses · eTable 13</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/">Frisell · 형제 비교</a></p>
+</div>
 
 </section>
-<section id="lecture-14" class="slide level2">
-<h2>층화 Cox 모형은 어머니마다 기저위험을 따로 둔다</h2>
-<div class="topic"><span>14　형제 비교와 층화 Cox</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p>같은 시점이라도 가정마다 첫 진단의 기본 발생 속도인 <strong>기저위험</strong>이 다를 수 있다.</p>
-<div class="pair">
-<div>가족별로 달라질 수 있는 값<b>기저위험의 형태</b><em>같은 어머니의 자녀로 위험집합을 구성한다.</em></div>
-<div>여러 가족에서 함께 추정하는 부분<b>공통 노출 HR</b><em>가족 안에서 관찰한 노출 차이를 모은다.</em></div>
+<section id="lecture-14" class="slide level2 smaller">
+<h2>Stratified Cox model</h2>
+<ul>
+<li><strong>어머니별 기저위험</strong>　같은 시점에도 첫 진단의 기본 발생 속도는 가족마다 다를 수 있다. <br><br></li>
+<li><strong>위험집합</strong>　같은 어머니의 자녀로 구성한다. <br><br></li>
+<li><strong>공통 노출 HR</strong>　가족 안에서 관찰한 노출 차이를 모아 추정한다. <br><br></li>
+<li>산모 나이, 출산력, 임신 전 질환과 외래 이용 등 임신마다 달라질 수 있는 특성은 추가로 보정했다.</li>
+</ul>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Sibling-Matched Analyses · E8 · Figure 4 각주 a</a>　·　<a href="https://public.econ.duke.edu/stata/Stata-13-Documentation/st.pdf#page=129">Stata · 층화 Cox</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/">Frisell · 형제 비교</a></p>
 </div>
-<div class="key">
-<p>형제 비교에서도 산모 나이, 출산력, 임신 전 질환과 외래 이용 등 임신마다 달라질 수 있는 특성은 추가로 보정했다.</p>
-</div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Sibling-Matched Analyses　 /　 E8 · Figure 4 각주 a</span><span><a href="https://public.econ.duke.edu/stata/Stata-13-Documentation/st.pdf#page=129" target="_blank" rel="noopener">Stata · 층화 Cox</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/" target="_blank" rel="noopener">Frisell · 형제 비교</a></span></div>
 
 </section>
-<section id="lecture-15" class="slide level2">
-<h2>왜 HR이 1.13에서 1.00으로 달라졌을까?</h2>
-<div class="topic"><span>15　형제 비교와 층화 Cox</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>중첩가중 HR 1.13</strong>　→　<strong>형제 비교 HR 1.00</strong>　 ·　전체 신경정신질환</p>
+<section id="lecture-15" class="slide level2 smaller">
+<h2>Why did 1.13 become 1.00?</h2>
+<div class="panel-tabset">
+<ul id="tabset-9" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-9-1">Interpretation</a></li><li><a href="#tabset-9-2">Sibling cohort</a></li></ul>
+<div class="tab-content">
+<div id="tabset-9-1">
+<ul>
+<li>전체 신경정신질환의 보정 HR은 <strong>중첩가중 1.13, 형제 비교 1.00</strong>이었다. <br><br></li>
+<li>형제 비교는 가족 공통 요인의 교란을 줄인다. 분석 대상과 보정 변수도 달라진다. <br><br></li>
+<li>가족 공통 요인이 차이의 일부를 설명할 수 있다. 각 요인의 기여도는 알 수 없다.</li>
+</ul>
+</div>
+<div id="tabset-9-2">
+<p><strong>형제 비교 코호트</strong>에서도 임신마다 달라지는 특성이 있다.</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1477,17 +1516,17 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<p>형제 비교는 가족 공통 요인의 교란을 줄인다. 분석 대상과 보정 변수도 달라진다.</p>
-<div class="key">
-<p>가족 공통 요인이 차이의 일부를 설명할 수 있다. 각 요인의 기여도는 알 수 없다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E6, E8 · Figure 2, 4　 /　 형제 비교 코호트 · eTable 13–14</span><span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/" target="_blank" rel="noopener">Frisell · 형제 비교</a></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E6, E8 · Figure 2, 4 · 형제 비교 코호트 · eTable 13–14</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/">Frisell · 형제 비교</a></p>
+</div>
 
 </section>
-<section id="lecture-16" class="slide level2">
-<h2>처방 기준과 대상자를 바꿔도 연관성은 남았다</h2>
-<div class="topic"><span>16　민감도 분석과 E-value</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>민감도 분석</strong>　중첩가중 코호트에서 전체 신경정신질환을 비교했다.</p>
+<section id="lecture-16" class="slide level2 smaller">
+<h2>Sensitivity analysis</h2>
+<p><strong>전체 신경정신질환</strong>　·　중첩가중 코호트</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1514,16 +1553,24 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>두 분석 모두 가족이 공유하는 미측정 요인의 영향을 받을 수 있다.</p>
+<p>처방 기준과 대상자를 바꿔도 연관성은 남았다. 두 분석 모두 가족이 공유하는 미측정 요인의 영향을 받을 수 있다.</p>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, Figure 2 · eTable 4, 5, 8, 9 · 전체 신경정신질환</a></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　Figure 2　 /　 eTable 4, 5, 8, 9 · 전체 신경정신질환</span><span></span></div>
 
 </section>
-<section id="lecture-17" class="slide level2">
-<h2>미측정 교란이 얼마나 강하면 연관성을 설명할까?</h2>
-<div class="topic"><span>17　민감도 분석과 E-value</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<p><strong>E-value</strong>는 관찰된 연관성을 설명할 미측정 교란의 최소 강도를 상대위험도(RR) 척도로 나타낸다.</p>
+<section id="lecture-17" class="slide level2 smaller">
+<h2>E-value</h2>
+<div class="panel-tabset">
+<ul id="tabset-10" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-10-1">Concept</a></li><li><a href="#tabset-10-2">In this paper</a></li></ul>
+<div class="tab-content">
+<div id="tabset-10-1">
+<ul>
+<li>미측정 교란이 얼마나 강하면 관찰된 연관성을 설명할 수 있을까? <br><br></li>
+<li><strong>E-value</strong>는 필요한 교란의 최소 강도를 <strong>상대위험도(RR)</strong> 척도로 나타낸다.</li>
+</ul>
+</div>
+<div id="tabset-10-2">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1545,44 +1592,57 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>미측정 요인이 처방 및 자녀 진단과 각각 <strong>1.51배</strong>의 강도로 연관되면, 관찰된 차이 전체를 설명할 수 있다.</p>
+<p>미측정 요인이 처방 및 자녀 진단과 각각 <strong>1.51배</strong>의 강도로 연관되면 관찰된 차이 전체를 설명할 수 있다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　중첩가중 코호트 · eTable 5, 보정 모형</span><span><a href="https://pubmed.ncbi.nlm.nih.gov/28693043/" target="_blank" rel="noopener">VanderWeele &amp; Ding · E-value</a></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, 중첩가중 코호트 · eTable 5, 보정 모형</a>　·　<a href="https://pubmed.ncbi.nlm.nih.gov/28693043/">VanderWeele &amp; Ding · E-value</a></p>
+</div>
 
 </section>
-<section id="lecture-18" class="slide level2">
-<h2>형제 비교에서는 뚜렷한 위험 증가가 관찰되지 않았다</h2>
-<div class="topic"><span>18　결론과 한계</span><span>JAMA　/　2026　　 STATISTICS</span></div>
-<div class="pair">
-<div>중첩가중 코호트<b>HR 1.13</b><em>측정된 특성을 맞춘 뒤에도 연관성이 남았다.</em></div>
-<div>형제 비교 코호트<b>HR 1.00</b><em>가족 안에서 비교하자 신뢰구간이 1을 포함했다.</em></div>
+<section id="lecture-18" class="slide level2 smaller">
+<h2>Take-home message</h2>
+<ul>
+<li><strong>중첩가중 HR 1.13</strong>　측정된 특성을 맞춘 뒤에도 연관성이 남았다. <br><br></li>
+<li><strong>형제 비교 HR 1.00</strong>　신뢰구간이 1을 포함했다. 뚜렷한 위험 증가는 관찰되지 않았다. <br><br></li>
+<li>처방 기록으로 실제 복용을 확인하기 어렵고, 임신마다 달라지는 교란요인도 남을 수 있다. <br><br></li>
+<li>이 연구만으로 약물의 인과적 영향이나 모든 상황에서의 안전성을 확정할 수 없다.</li>
+</ul>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E6, E8–9 · Figure 2, 4, Limitations, Conclusions</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/">Frisell · 형제 비교</a></p>
 </div>
-<p>처방 기록으로 실제 복용을 확인하기 어렵고, 임신마다 달라지는 교란요인도 남을 수 있다.</p>
-<div class="key">
-<p>이 연구만으로 약물의 인과적 영향이나 모든 상황에서의 안전성을 확정할 수 없다.</p>
-</div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E6, E8–9 · Figure 2, 4, Limitations, Conclusions</span><span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8096426/" target="_blank" rel="noopener">Frisell · 형제 비교</a></span></div>
 
 </section>
-<section id="appendix-1" class="slide level2 extra">
-<h2>여러 결과를 검정할 때는 작은 P값부터 확인한다</h2>
-<div class="topic"><span>A1　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
-<p><strong>Bonferroni–Holm 보정</strong>은 여러 검정 중 한 번이라도 참인 귀무가설을 기각할 확률을 관리한다.</p>
+<section id="appendix-1" class="slide level2 smaller">
+<h2>A1. Bonferroni–Holm</h2>
+<div class="panel-tabset">
+<ul id="tabset-11" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-11-1">How</a></li><li><a href="#tabset-11-2">Formula</a></li></ul>
+<div class="tab-content">
+<div id="tabset-11-1">
+<ul>
+<li>여러 검정 중 한 번이라도 참인 귀무가설을 기각할 확률을 관리한다. <br><br></li>
+<li>원래 P값을 <strong>작은 순서대로</strong> 비교한다. 기준을 넘는 첫 순위에서 기각을 멈춘다. <br><br></li>
+<li>전체 신경정신질환의 <strong>보정 P &lt; 0.001</strong>이다. 이미 보정한 P값은 0.05와 비교한다.</li>
+</ul>
+</div>
+<div id="tabset-11-2">
 <div class="formula">p<sub>(i)</sub> ≤ α / (m − i + 1)</div>
-<div class="small">
-<p>m　검정 수　　 i　작은 P값부터 매긴 순위　　 α　전체 유의수준 0.05</p>
+<ul>
+<li><strong>m</strong>　검정 수 <br><br></li>
+<li><strong>i</strong>　작은 P값부터 매긴 순위 <br><br></li>
+<li><strong>α</strong>　전체 유의수준 0.05</li>
+</ul>
 </div>
-<p>원래 P값을 작은 순서대로 비교한다. 기준을 넘는 첫 순위에서 기각을 멈춘다.</p>
-<div class="key">
-<p>전체 신경정신질환의 <strong>보정 P &lt; 0.001</strong>이다. 이미 보정한 P값은 0.05와 비교한다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Statistical Analysis　 /　 eTable 5 · 보정 모형</span><span><a href="https://nocache.mdrc.org/sites/default/files/EC%20Methods%20Paper_2016.pdf#page=43" target="_blank" rel="noopener">Holm 절차 · MDRC p.43</a></span></div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Statistical Analysis · eTable 5 · 보정 모형</a>　·　<a href="https://nocache.mdrc.org/sites/default/files/EC%20Methods%20Paper_2016.pdf#page=43">Holm 절차 · MDRC p.43</a></p>
+</div>
 
 </section>
-<section id="appendix-2" class="slide level2 extra">
-<h2>두 약제의 HR은 각각 비노출군과 비교한 값이다</h2>
-<div class="topic"><span>A2　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
+<section id="appendix-2" class="slide level2 smaller">
+<h2>A2. Drug classes</h2>
 <p><strong>Figure 3</strong>　중첩가중 코호트 · 전체 신경정신질환</p>
 <table class="caption-top">
 <thead>
@@ -1605,17 +1665,22 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<p>저자들은 두 약제 간 차이가 통계적으로 유의하지 않았다고 보고했다.</p>
-<div class="key">
-<p>두 약제의 직접 비교 P값은 확인되지 않는다. 약제와 용량을 묶어 보고한 P값과 구별해야 한다.</p>
+<ul>
+<li>저자들은 두 약제 간 차이가 통계적으로 유의하지 않았다고 보고했다. <br><br></li>
+<li>두 약제의 직접 비교 P값은 확인되지 않는다. 약제와 용량을 묶어 보고한 P값과 구별해야 한다.</li>
+</ul>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E6–7 · Figure 3 발췌, Subgroup Analyses · eTable 11</a></p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E6–7 · Figure 3 발췌, Subgroup Analyses　 /　 eTable 11</span><span></span></div>
 
 </section>
-<section id="appendix-3" class="slide level2 extra">
-<h2>우도비 검정은 두 모형의 적합도를 비교한다</h2>
-<div class="topic"><span>A3　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
-<div class="tight">
+<section id="appendix-3" class="slide level2 smaller">
+<h2>A3. Likelihood ratio test</h2>
+<div class="panel-tabset">
+<ul id="tabset-12" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-12-1">Trimester</a></li><li><a href="#tabset-12-2">Test</a></li></ul>
+<div class="tab-content">
+<div id="tabset-12-1">
+<p><strong>Figure 3</strong>　전체 신경정신질환 · 각 시기의 기준은 비노출군</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1639,20 +1704,28 @@ margin-right: 0; }
 </tbody>
 </table>
 </div>
-<div class="small">
-<p>Figure 3　전체 신경정신질환 · 각 시기의 기준은 비노출군</p>
+<div id="tabset-12-2">
+<ul>
+<li><strong>우도비 검정</strong>　두 모형의 적합도를 비교한다. <br><br></li>
+<li>같은 자료에서 제약을 둔 모형과 제약을 푼 모형의 로그부분우도를 비교한다. <br><br></li>
+<li>삼분기 항목의 <strong>P &lt; 0.001</strong>만으로 어느 두 시기가 다른지 알 수 없다.</li>
+</ul>
 </div>
-<p>같은 자료에서 제약을 둔 모형과 제약을 푼 모형의 로그부분우도를 비교한다.</p>
-<div class="key">
-<p>삼분기 항목의 <strong>P &lt; 0.001</strong>만으로 어느 두 시기가 다른지 알 수 없다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5–7 · Figure 3 발췌　 /　 eTable 11 · Trimester</span><span><a href="https://stat.ethz.ch/R-manual/R-devel/library/survival/html/anova.coxph.html" target="_blank" rel="noopener">Cox 모형 비교 · survival</a></span></div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5–7 · Figure 3 발췌 · eTable 11 · Trimester</a>　·　<a href="https://stat.ethz.ch/R-manual/R-devel/library/survival/html/anova.coxph.html">Cox 모형 비교 · survival</a></p>
+</div>
 
 </section>
-<section id="appendix-4" class="slide level2 extra">
-<h2>ADHD의 HR 1.26은 비가중 코호트 값이다</h2>
-<div class="topic"><span>A4　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
-<p><strong>PPI 단독 · 누적 일일상용량(DDD) 33백분위수 이하</strong>　비노출군 대비 ADHD</p>
+<section id="appendix-4" class="slide level2 smaller">
+<h2>A4. ADHD and PPI dose</h2>
+<div class="panel-tabset">
+<ul id="tabset-13" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-13-1">Results</a></li><li><a href="#tabset-13-2">Reporting check</a></li></ul>
+<div class="tab-content">
+<div id="tabset-13-1">
+<p><strong>PPI 단독 · 누적 일일상용량(DDD) 33백분위수 이하</strong></p>
+<p>비노출군 대비 ADHD</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1674,24 +1747,33 @@ margin-right: 0; }
 </tr>
 </tbody>
 </table>
-<div class="key">
-<p>비가중 코호트의 점추정값이 신뢰구간 상한보다 크다. 어느 숫자가 잘못됐는지 확정할 수 없어 원문대로 표시했다.</p>
 </div>
-<div class="small">
-<p>비가중은 중첩가중치를 쓰지 않았다는 뜻이다. 두 열 모두 공변량을 보정한 HR이다.</p>
+<div id="tabset-13-2">
+<ul>
+<li>ADHD의 HR <strong>1.26은 비가중 코호트</strong> 값이다. 두 코호트 모두 공변량을 보정한 HR이다. <br><br></li>
+<li>비가중은 중첩가중치를 쓰지 않았다는 뜻이다. <br><br></li>
+<li>비가중 코호트의 점추정값이 신뢰구간 상한보다 크다. 어느 숫자가 잘못됐는지 확정할 수 없어 원문대로 표시했다.</li>
+</ul>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　보충자료 1 pp.19–20 · eTable 10　 /　 p.24 · eTable 11</span><span></span></div>
+</div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, 보충자료 1 pp.19–20 · eTable 10 · p.24 · eTable 11</a></p>
+</div>
 
 </section>
-<section id="appendix-5" class="slide level2 extra">
-<h2>중첩가중에서 성향점수 0.5가 중요한 이유</h2>
-<div class="topic"><span>A5　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
-<p>산모 N명의 성향점수가 모두 e일 때 각 군의 예상 인원에 가중치를 곱한다.</p>
+<section id="appendix-5" class="slide level2 smaller">
+<h2>A5. Overlap weights</h2>
+<div class="panel-tabset">
+<ul id="tabset-14" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-14-1">Formula</a></li><li><a href="#tabset-14-2">Example</a></li></ul>
+<div class="tab-content">
+<div id="tabset-14-1">
+<p>산모 <strong>N명</strong>의 성향점수가 모두 <strong>e</strong>일 때 각 군의 예상 인원에 가중치를 곱한다.</p>
 <div class="formula">노출군　Ne × (1 − e)　=　N(1 − e) × e　비노출군</div>
-<div class="token">
-<p>가상의 예시 · 정규화 전 각 군의 예상 가중치 합</p>
+<p>최종 비중은 성향점수별 원래 인원에도 좌우된다.</p>
 </div>
-<div class="tight">
+<div id="tabset-14-2">
+<p><strong>가상의 예시</strong>　정규화 전 각 군의 예상 가중치 합</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1717,20 +1799,27 @@ margin-right: 0; }
 </tbody>
 </table>
 </div>
-<div class="small">
-<p>최종 비중은 성향점수별 원래 인원에도 좌우된다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · 가중법　 /　 일반 원리와 가상의 예시</span><span><a href="https://doi.org/10.1001/jama.2020.7819" target="_blank" rel="noopener">Thomas 등 · JAMA 2020</a>　·　<a href="https://www2.stat.duke.edu/~fl35/OW/ICHPS2023.pdf#page=10" target="_blank" rel="noopener">Duke · 가중치와 대상 집단</a></span></div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · 가중법</a>　·　<a href="https://doi.org/10.1001/jama.2020.7819">Thomas 등 · JAMA 2020</a>　·　<a href="https://www2.stat.duke.edu/~fl35/OW/ICHPS2023.pdf#page=10">Duke · 가중치와 대상 집단</a></p>
+</div>
 
 </section>
-<section id="appendix-6" class="slide level2 extra">
-<h2>층화 Cox 모형에서 가족별 기저위험은 약분된다</h2>
-<div class="topic"><span>A6　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
+<section id="appendix-6" class="slide level2 smaller">
+<h2>A6. Stratified Cox model</h2>
+<div class="panel-tabset">
+<ul id="tabset-15" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-15-1">Formula</a></li><li><a href="#tabset-15-2">Terms</a></li></ul>
+<div class="tab-content">
+<div id="tabset-15-1">
 <div class="formula">h<sub>ij</sub>(t) = h<sub>0j</sub>(t) exp(β A<sub>ij</sub> + γᵀ X<sub>ij</sub>)</div>
-<div class="small">
-<p>j　어머니의 층　　 i　자녀　　 t　추적 시점　　 h　순간위험　　 T　벡터의 전치</p>
+<ul>
+<li><strong>j</strong>　어머니의 층　　 <strong>i</strong>　자녀 <br><br></li>
+<li><strong>t</strong>　추적 시점　　 <strong>h</strong>　순간위험　　 <strong>T</strong>　벡터의 전치 <br><br></li>
+<li>같은 층에서 같은 시점의 위험비를 구하면 <strong>기저위험이 약분</strong>된다.</li>
+</ul>
 </div>
-<div class="tight">
+<div id="tabset-15-2">
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -1754,34 +1843,47 @@ margin-right: 0; }
 </tbody>
 </table>
 </div>
-<div class="key">
-<p>같은 층에서 같은 시점의 위험비를 구하면 기저위험이 약분된다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Sibling-Matched Analyses　 /　 일반 모형식</span><span><a href="https://public.econ.duke.edu/stata/Stata-13-Documentation/st.pdf#page=129" target="_blank" rel="noopener">Stata · 층화 Cox</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12" target="_blank" rel="noopener">Duke · 부분우도</a></span></div>
+</div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Sibling-Matched Analyses · 일반 모형식</a>　·　<a href="https://public.econ.duke.edu/stata/Stata-13-Documentation/st.pdf#page=129">Stata · 층화 Cox</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12">Duke · 부분우도</a></p>
+</div>
 
 </section>
-<section id="appendix-7" class="slide level2 extra">
-<h2>부분우도는 사건이 생긴 순서에서 정보를 얻는다</h2>
-<div class="topic"><span>A7　부록  /  질의응답</span><span>JAMA　/　2026　　 APPENDIX</span></div>
+<section id="appendix-7" class="slide level2 smaller">
+<h2>A7. Partial likelihood</h2>
+<div class="panel-tabset">
+<ul id="tabset-16" class="panel-tabset-tabby"><li><a data-tabby-default href="#tabset-16-1">How</a></li><li><a href="#tabset-16-2">Formula</a></li></ul>
+<div class="tab-content">
+<div id="tabset-16-1">
+<ul>
+<li>부분우도는 사건이 생긴 순서에서 정보를 얻는다. <br><br></li>
+<li><strong>분자</strong>　실제 진단된 아이의 상대위험 점수 <br><br></li>
+<li><strong>분모</strong>　위험집합 전체의 점수 합. 검열된 아이도 관찰 중인 시점에는 포함된다. <br><br></li>
+<li>부분우도 L을 가장 크게 만드는 계수를 찾는다.</li>
+</ul>
+</div>
+<div id="tabset-16-2">
 <div class="formula">L(β) = ∏<sub>i ∈ D</sub>　[ exp(βᵀX<sub>i</sub>) / ∑<sub>j ∈ R(tᵢ)</sub> exp(βᵀX<sub>j</sub>) ]</div>
-<div class="small">
-<p>D　사건이 생긴 사람의 집합　　 tᵢ　i의 사건 시점　　 R(tᵢ)　그 직전의 위험집합</p>
+<ul>
+<li><strong>D</strong>　사건이 생긴 사람의 집합　　 <strong>tᵢ</strong>　i의 사건 시점 <br><br></li>
+<li><strong>R(tᵢ)</strong>　그 직전의 위험집합 <br><br></li>
+<li><strong>X</strong>　노출과 공변량 벡터　　 <strong>β</strong>　회귀계수 벡터 <br><br></li>
+<li><strong>∏</strong>　모든 사건에 대해 곱함　　 <strong>T</strong>　전치</li>
+</ul>
 </div>
-<div class="small">
-<p>X　노출과 공변량 벡터　　 β　회귀계수 벡터　　 ∏　모든 사건에 대해 곱함　　 T　전치</p>
 </div>
-<p>분자에는 실제 진단된 아이의 상대위험 점수, 분모에는 위험집합 전체의 점수 합이 들어간다.</p>
-<div class="key">
-<p>부분우도 L을 가장 크게 만드는 계수를 찾는다. 검열된 아이도 관찰 중이면 분모에 들어간다.</p>
 </div>
-<div class="source"><span><a href="https://doi.org/10.1001/jama.2025.23956" target="_blank" rel="noopener">Hong 등, JAMA 2026</a>　E5 · Cox 모형　 /　 동시 사건과 가중치가 없는 기본식</span><span><a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12" target="_blank" rel="noopener">Duke · 부분우도</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html" target="_blank" rel="noopener">UCLA · 생존분석</a></span></div>
+<div class="source">
+<p><a href="https://doi.org/10.1001/jama.2025.23956">Hong 등, E5 · Cox 모형 · 동시 사건과 가중치가 없는 기본식</a>　·　<a href="https://www2.stat.duke.edu/~fl35/teaching/610-26F/Lec14-Survival.pdf#page=12">Duke · 부분우도</a>　·　<a href="https://stats.oarc.ucla.edu/wp-content/uploads/2025/02/survival_r_slides.html">UCLA · 생존분석</a></p>
+</div>
 
 
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-
+<p>ACID</p>
 </div>
 </div></div>
 
@@ -2767,7 +2869,7 @@ window.QuartoSupport = function () {
       // Full list of configuration options available at:
       // https://revealjs.com/config/
       Reveal.initialize({
-'controlsAuto': false,
+'controlsAuto': true,
 'previewLinksAuto': false,
 'pdfSeparateFragments': false,
 'autoAnimateEasing': "ease",
@@ -2795,7 +2897,7 @@ window.QuartoSupport = function () {
         progress: true,
 
         // Display the page number of the current slide
-        slideNumber: false,
+        slideNumber: 'c/t',
 
         // 'all', 'print', or 'speaker'
         showSlideNumber: 'all',
@@ -2920,12 +3022,12 @@ window.QuartoSupport = function () {
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1280,
+        width: 1050,
 
-        height: 720,
+        height: 700,
 
         // Factor of the display size that should remain empty around the content
-        margin: 4.0e-2,
+        margin: 0.1,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
